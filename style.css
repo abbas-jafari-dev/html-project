@@ -39,7 +39,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: #daa6df;
+    background-color: #7061f8;
 
     & .container {
         display: flex;
